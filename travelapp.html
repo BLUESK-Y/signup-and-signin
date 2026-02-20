@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style2.css">
+</head>
+<body>
+     <main>
+        <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #0d6efd;">
+            <div class="container">
+                <a class="navbar-brand text-white fw-bold" href="#">Wanderly</a>
+                <!-- Hamburger -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu Items -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#about-section">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#destinations">Destinations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Explore The World</h1>
+                <p>Discover beautiful destinations and unforgettable adventures.</p>
+                <a href="#" class="hero-btn">Start Your Journey</a>
+            </div>
+        </section>
+        <section class="about-section" id="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h2>About Wanderly</h2>
+                    <p>
+                    Wanderly is your ultimate travel companion — helping you discover breathtaking 
+                    destinations, plan unforgettable trips, and explore the world with ease. 
+                    We bring together expert recommendations, curated guides, and seamless planning tools 
+                    to make your travel experience effortless.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <h3>🌍 Curated Destinations</h3>
+                        <p>Handpicked locations with detailed insights, hidden gems, and must-visit spots.</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h3>🧭 Smart Trip Planner</h3>
+                        <p>Create personalized itineraries based on your preferences, time, and budget.</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h3>🏨 Stay & Food Guides</h3>
+                        <p>Find the best hotels, restaurants, and local experiences recommended by travelers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="destinations" id="destinations">
+            <div class="wrap">
+                <header class="dest-header">
+                    <h2>Popular Destinations</h2>
+                    <p class="sub">Hand-picked places to inspire your next trip.</p>
+                </header>
+
+                <div class="dest-list">
+                    <!-- Destination 1 -->
+                    <article class="dest-card">
+                        <div class="dest-image">
+                            <img src="./images/photo2.png" alt="sea">
+                        </div>
+                        <div class="dest-body">
+                            <h3>Azure Coast</h3>
+                            <p>White-sand beaches, crystal-clear waters and charming seaside towns — perfect for relaxation and water sports.</p>
+                            <a class="dest-btn" href="#">Explore Azure Coast</a>
+                        </div>
+                    </article>
+
+                    <!-- Destination 2 -->
+                    <article class="dest-card">
+                        <div class="dest-image">
+                            <img src="./images/photo3.png" alt="lake">
+                        </div>
+                        <div class="dest-body">
+                            <h3>Highland Lakes</h3>
+                            <p>Dramatic peaks and tranquil lakes — ideal for hiking, photography and peaceful escapes in nature.</p>
+                            <a class="dest-btn" href="#">Explore Highland Lakes</a>
+                        </div>
+                    </article>
+
+                    <!-- Destination 3 -->
+                    <article class="dest-card">
+                        <div class="dest-image">
+                            <img src="./images/photo4.png" alt=" colorful buildings">
+                        </div>
+                        <div class="dest-body">
+                            <h3>City Colors</h3>
+                            <p>Bustling markets, historic lanes and lively cafes — a cultural playground for food lovers and explorers.</p>
+                            <a class="dest-btn" href="#">Explore City Colors</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="contact-container">
+                <h2>Get in Touch</h2>
+                <p>Have questions or want updates? Send us a message!</p>
+
+                <form>
+                    <!-- Name -->
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <!-- Email -->
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <!-- Message -->
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+
+                    <!-- Button -->
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+        <footer class="footer">
+            <p>© 2025 Wanderly. All Rights Reserved.</p>
+            <p>
+                <a href="#">Home</a> |
+                <a href="#">Destinations</a> |
+                <a href="#">Features</a> |
+                <a href="#">Contact</a>
+            </p>
+        </footer>
+    </main>
+</body>
+</html>

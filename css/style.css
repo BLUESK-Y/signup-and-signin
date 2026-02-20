@@ -1,0 +1,141 @@
+:root {
+    --primary: #1f6f78;
+    --primary-dark: #155e63;
+    --light-bg: #f5f7fa;
+    --error: #dc3545;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    background-color: var(--light-bg);
+}
+
+/* LEFT IMAGE GRID */
+.image-section {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 100vh;
+}
+
+.image-box {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.image-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.7));
+}
+
+.image1 {
+    background-image: url('../images/photo5.png'); /* Eiffel */
+    grid-row: span 2;
+}
+
+.image2 {
+    background-image: url('../images/photo2.png'); /* Santorini */
+}
+
+.image3 {
+    background-image: url('../images/photo6.png'); /* Machu Picchu */
+}
+
+.overlay-content {
+    position: absolute;
+    bottom: 15%;
+    left: 10%;
+    color: white;
+    z-index: 2;
+    max-width: 80%;
+}
+
+.overlay-content h1 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.overlay-content p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* RIGHT FORM */
+.form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-container {
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 1.5rem;
+}
+
+.btn-theme {
+    background-color: var(--primary);
+    color: white;
+    padding: 0.7rem;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-theme:hover {
+    background-color: var(--primary-dark);
+}
+
+.toggle {
+    position: absolute;
+    right: 15px;
+    top: 38px;
+    cursor: pointer;
+}
+
+.error {
+    color: var(--error);
+    font-size: 0.8rem;
+}
+
+input.error-border {
+    border: 2px solid var(--error);
+}
+
+/* RESPONSIVE */
+
+/* Mobile */
+@media (max-width: 768px) {
+    .image-section {
+        display: none;
+    }
+
+    .form-container {
+        padding: 1rem;
+    }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .overlay-content h1 {
+        font-size: 1.5rem;
+    }
+}
